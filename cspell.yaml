@@ -1,0 +1,22 @@
+version: "0.2"
+language: en-US, en-GB
+allowCompoundWords: true
+ignorePaths:
+  - _typos.toml
+  - target/
+ignoreRegExpList:
+  # Ignore usernames that are @'d
+  - /@[\w-]*/g
+  # Ignore unicode characters
+  - /(\\u[0-9a-fA-F]{4}|\\U[0-9a-fA-F]{8})/g
+  # Ignore Rust's braced unicode escapes, e.g. \u{fffb}
+  - /\\u\{[0-9a-fA-F]+\}/g
+  # Ignore escape sequences and ANSI SGR codes in string literals
+  - /\\[nrt0]/g
+  - /\[[0-9;]+m/g
+words:
+  - defmt
+  - docsrs
+  - nums
+  - Seonghoon
+  - strftime

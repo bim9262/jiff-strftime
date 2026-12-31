@@ -1,0 +1,27 @@
+[package]
+name = "jiff-strftime"
+version = "0.0.1"
+description = "strftime localized formatting for Jiff"
+documentation = "https://docs.rs/jiff-strftime/"
+repository = "https://github.com/bim9262/jiff-strftime"
+keywords = ["date", "time", "calendar"]
+categories = ["date-and-time"]
+readme = "README.md"
+license = "MIT OR Apache-2.0"
+include = ["src/*", "LICENSE.txt", "CITATION.cff"]
+edition = "2024"
+
+[features]
+default = ["std"]
+defmt = ["dep:defmt", "pure-rust-locales/defmt"]
+std = []
+core-error = []
+
+[dependencies]
+defmt = { version = "1.0.1", optional = true }
+jiff = "1.1.1"
+pure-rust-locales = "0.8.2"
+
+[package.metadata.docs.rs]
+all-features = true
+rustdoc-args = ["--cfg", "docsrs"]
