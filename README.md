@@ -1,6 +1,7 @@
 # jiff-strftime
 
 strftime localized formatting for Jiff dates and times.
+The strftime formatting code is adapted from [Chrono](https://github.com/chronotope/chrono).
 
 ```rust
 use jiff::civil::date;
