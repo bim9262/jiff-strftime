@@ -15,8 +15,22 @@ ignoreRegExpList:
   - /\\[nrt0]/g
   - /\[[0-9;]+m/g
 words:
+  - ABDAY
+  - ABMON
+  - ampm
+  - clippy
   - defmt
+  - devel
+  - dimanche
   - docsrs
+  - dtolnay
+  - février
+  - fmtr
+  - juillet
+  - Juli
+  - noconfirm
+  - noprogressbar
   - nums
-  - Seonghoon
+  - Sonntag
   - strftime
+  - ᏒᎯᏱᎢᏗᏢ
